@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangáteria ≽^• ˕ • ྀི≼</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Fonte bonita -->
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: rgb(255, 192, 223);
+      font-family: 'JetBrains Mono', monospace;
+      color: #222;
+      padding-bottom: 60px;
+    }
+
+    h1, h2 {
+      font-weight: bold;
+    }
+
+    .container {
+      margin-top: 50px;
+      background: #fff;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .navbar {
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+
+    .bg-body-tertiary {
+      background-color: rgb(255, 239, 97) !important;
+    }
+
+    .img-fluid {
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    /* Animações suaves */
+    .container:hover {
+      transform: scale(1.01);
+      transition: 0.3s ease-in-out;
+    }
+
+    /* Links bonitos */
+    .nav-link {
+      font-weight: 500;
+      color: #222;
+    }
+
+    .nav-link:hover {
+      color: #e60073;
+    }
+
+    /* Rodapé opcional */
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    /* Estilos do Modo Escuro */
+    .dark-mode {
+      background-color: #222 !important;
+      color: #ffe951 !important;
+    }
+    .dark-mode .container {
+      background: #333 !important;
+      color: #ffe951 !important;
+    }
+    .dark-mode .navbar,
+    .dark-mode .bg-body-tertiary {
+      background-color: #333 !important;
+      color: #ffe951 !important;
+    }
+    .dark-mode .nav-link {
+      color: #ffe951 !important;
+    }
+    .dark-mode .nav-link:hover {
+      color: #ff169e !important;
+    }
+    .dark-mode footer {
+      color: #ffe951 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Mangáteria</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="#">Página Inicial</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="login.html">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="produtos.html">Produtos</a>
+          </li>
+        </ul>
+        <!-- Botão Dark Mode -->
+        <button id="darkModeToggle" class="btn ms-3" style="background-color: #222; color: #ffe951;">
+          🌙 Modo Escuro
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Imagem de topo -->
+  <img src="img/cuuuuuuuuuuuuuuuuu.jpg" class="img-fluid w-100" alt="Logo da Mangáteria">
+
+  <!-- Conteúdo principal -->
+  <div class="container">
+    <h1>Sobre Nós</h1>
+    <p>
+      Na <strong>Mangatéria</strong>, cada página conta uma história que pulsa com sentimentos, batalhas e sonhos.
+      Somos uma loja feita por amantes de mangá, para quem vive intensamente cada quadro.
+      Do drama mais profundo ao shounen mais eletrizante, aqui você encontra títulos clássicos, lançamentos e raridades que tocam o coração.
+      Entre, escolha sua próxima aventura e mergulhe no mundo que só os mangás sabem criar.
+    </p>
+
+    <h2>Contato ☎️</h2>
+    <p>
+      Esperamos que cada mangá escolhido aqui te leve para mundos incríveis e te faça sentir tudo aquilo que só boas histórias conseguem.
+      Volte sempre que quiser se emocionar, rir, chorar ou simplesmente fugir da realidade por algumas páginas.  
+      Até a próxima aventura! 📚✨
+    </p>
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+    &copy; 2025 Mangatéria ✦ Todos os direitos reservados ✦ Feito com carinho por fãs de mangás.
+  </footer>
+
+  <!-- Script do Modo Escuro -->
+  <script>
+    const toggleBtn = document.getElementById('darkModeToggle');
+    toggleBtn.addEventListener('click', function () {
+      document.body.classList.toggle('dark-mode');
+      if(document.body.classList.contains('dark-mode')) {
+        toggleBtn.innerHTML = '☀️ Modo Claro';
+        toggleBtn.style.backgroundColor = '#ffe951';
+        toggleBtn.style.color = '#222';
+      } else {
+        toggleBtn.innerHTML = '🌙 Modo Escuro';
+        toggleBtn.style.backgroundColor = '#222';
+        toggleBtn.style.color = '#ffe951';
+      }
+    });
+  </script>
+</body>
+</html>
+
+
